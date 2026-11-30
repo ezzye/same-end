@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-11-29",
-  "fetchedAt": "2026-11-29T13:19:11.101Z",
-  "dataHash": "ef0f4a362946deda14453c638cb75fb06ccc26687670f056753e1b9303714180",
+  "checkedAt": "2026-11-30",
+  "fetchedAt": "2026-11-30T15:20:05.379Z",
+  "dataHash": "450ddf2e3a4ab2fba6e62d4b79136ef805694a38c76cf7c62ad71a86944cefef",
   "timezone": "UTC",
   "provider": "TheSportsDB",
   "providerApi": "v1",
@@ -87,156 +87,6 @@
       "status": "scheduled"
     },
     {
-      "id": "thesportsdb-2494115",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494115",
-      "providerTeamIds": [
-        "133632",
-        "133617"
-      ],
-      "home": "Crystal Palace",
-      "away": "Hull City",
-      "title": "Crystal Palace v Hull City",
-      "competition": "English Premier League",
-      "startsAt": 1795961100000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494115",
-      "checkedAt": "2026-11-29",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "India",
-          "channel": "Disney+ Hotstar",
-          "providerChannelId": "582"
-        },
-        {
-          "country": "Iceland",
-          "channel": "Stöð 2 Sport 3 IS",
-          "providerChannelId": "7943"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2494119",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494119",
-      "providerTeamIds": [
-        "133603",
-        "133616"
-      ],
-      "home": "Sunderland",
-      "away": "Tottenham Hotspur",
-      "title": "Sunderland v Tottenham Hotspur",
-      "competition": "English Premier League",
-      "startsAt": 1795961100000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494119",
-      "checkedAt": "2026-11-29",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "India",
-          "channel": "Disney+ Hotstar",
-          "providerChannelId": "582"
-        },
-        {
-          "country": "Iceland",
-          "channel": "Stöð 2 Sport 4 IS",
-          "providerChannelId": "7944"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2494111",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494111",
-      "providerTeamIds": [
-        "133600",
-        "134301"
-      ],
-      "home": "Fulham",
-      "away": "Bournemouth",
-      "title": "Fulham v Bournemouth",
-      "competition": "English Premier League",
-      "startsAt": 1795961100000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494111",
-      "checkedAt": "2026-11-29",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "India",
-          "channel": "Disney+ Hotstar",
-          "providerChannelId": "582"
-        },
-        {
-          "country": "Croatia",
-          "channel": "Arena Sport 7 HR",
-          "providerChannelId": "2401"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2494114",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494114",
-      "providerTeamIds": [
-        "133619",
-        "134777"
-      ],
-      "home": "Brighton and Hove Albion",
-      "away": "Newcastle United",
-      "title": "Brighton and Hove Albion v Newcastle United",
-      "competition": "English Premier League",
-      "startsAt": 1795961100000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494114",
-      "checkedAt": "2026-11-29",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "India",
-          "channel": "Disney+ Hotstar",
-          "providerChannelId": "582"
-        },
-        {
-          "country": "Iceland",
-          "channel": "Stöð 2 Sport 2 IS",
-          "providerChannelId": "7942"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2494112",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494112",
-      "providerTeamIds": [
-        "133604",
-        "133613"
-      ],
-      "home": "Arsenal",
-      "away": "Manchester City",
-      "title": "Arsenal v Manchester City",
-      "competition": "English Premier League",
-      "startsAt": 1795969800000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494112",
-      "checkedAt": "2026-11-29",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "India",
-          "channel": "Disney+ Hotstar",
-          "providerChannelId": "582"
-        },
-        {
-          "country": "Iceland",
-          "channel": "Stöð 2 Sport IS",
-          "providerChannelId": "7941"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
       "id": "thesportsdb-2494129",
       "provider": "TheSportsDB",
       "providerEventId": "2494129",
@@ -250,7 +100,7 @@
       "competition": "English Premier League",
       "startsAt": 1796155200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494129",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "status": "scheduled",
       "tv": [
         {
@@ -280,7 +130,7 @@
       "competition": "English Premier League",
       "startsAt": 1796239800000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494127",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "status": "scheduled",
       "tv": [
         {
@@ -292,36 +142,6 @@
           "country": "United Kingdom",
           "channel": "Sky Sports NFL",
           "providerChannelId": "8169"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2494125",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494125",
-      "providerTeamIds": [
-        "133613",
-        "133635"
-      ],
-      "home": "Manchester City",
-      "away": "Leeds United",
-      "title": "Manchester City v Leeds United",
-      "competition": "English Premier League",
-      "startsAt": 1796239800000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494125",
-      "checkedAt": "2026-11-29",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "India",
-          "channel": "Disney+ Hotstar",
-          "providerChannelId": "582"
-        },
-        {
-          "country": "France",
-          "channel": "MultiSports 2 FR",
-          "providerChannelId": "3190"
         }
       ],
       "tvCoverage": "partial"
@@ -340,13 +160,103 @@
       "competition": "English Premier League",
       "startsAt": 1796239800000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494124",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "status": "scheduled",
       "tv": [
         {
           "country": "Iceland",
           "channel": "Stöð 2 Sport 4 IS",
           "providerChannelId": "7944"
+        },
+        {
+          "country": "India",
+          "channel": "Disney+ Hotstar",
+          "providerChannelId": "582"
+        }
+      ],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2494122",
+      "provider": "TheSportsDB",
+      "providerEventId": "2494122",
+      "providerTeamIds": [
+        "133602",
+        "133603"
+      ],
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "title": "Liverpool v Sunderland",
+      "competition": "English Premier League",
+      "startsAt": 1796239800000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2494122",
+      "checkedAt": "2026-11-30",
+      "status": "scheduled",
+      "tv": [
+        {
+          "country": "Iceland",
+          "channel": "Stöð 2 Sport 3 IS",
+          "providerChannelId": "7943"
+        },
+        {
+          "country": "India",
+          "channel": "Disney+ Hotstar",
+          "providerChannelId": "582"
+        }
+      ],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2494125",
+      "provider": "TheSportsDB",
+      "providerEventId": "2494125",
+      "providerTeamIds": [
+        "133613",
+        "133635"
+      ],
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "title": "Manchester City v Leeds United",
+      "competition": "English Premier League",
+      "startsAt": 1796239800000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2494125",
+      "checkedAt": "2026-11-30",
+      "status": "scheduled",
+      "tv": [
+        {
+          "country": "India",
+          "channel": "Disney+ Hotstar",
+          "providerChannelId": "582"
+        },
+        {
+          "country": "France",
+          "channel": "MultiSports 2 FR",
+          "providerChannelId": "3190"
+        }
+      ],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2494126",
+      "provider": "TheSportsDB",
+      "providerEventId": "2494126",
+      "providerTeamIds": [
+        "134355",
+        "133604"
+      ],
+      "home": "Brentford",
+      "away": "Arsenal",
+      "title": "Brentford v Arsenal",
+      "competition": "English Premier League",
+      "startsAt": 1796242500000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2494126",
+      "checkedAt": "2026-11-30",
+      "status": "scheduled",
+      "tv": [
+        {
+          "country": "Spain",
+          "channel": "Movistar Liga de Campeones 1",
+          "providerChannelId": "8672"
         },
         {
           "country": "India",
@@ -370,43 +280,13 @@
       "competition": "English Premier League",
       "startsAt": 1796242500000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494120",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "status": "scheduled",
       "tv": [
         {
           "country": "Iceland",
           "channel": "Stöð 2 Sport 2 IS",
           "providerChannelId": "7942"
-        },
-        {
-          "country": "India",
-          "channel": "Disney+ Hotstar",
-          "providerChannelId": "582"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2494126",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494126",
-      "providerTeamIds": [
-        "134355",
-        "133604"
-      ],
-      "home": "Brentford",
-      "away": "Arsenal",
-      "title": "Brentford v Arsenal",
-      "competition": "English Premier League",
-      "startsAt": 1796242500000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494126",
-      "checkedAt": "2026-11-29",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "Spain",
-          "channel": "Movistar Liga de Campeones 1",
-          "providerChannelId": "8672"
         },
         {
           "country": "India",
@@ -430,7 +310,7 @@
       "competition": "English Premier League",
       "startsAt": 1796242500000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494128",
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "status": "scheduled",
       "tv": [
         {
@@ -442,6 +322,66 @@
           "country": "United Kingdom",
           "channel": "Sky Sports NFL",
           "providerChannelId": "8169"
+        }
+      ],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2494121",
+      "provider": "TheSportsDB",
+      "providerEventId": "2494121",
+      "providerTeamIds": [
+        "134301",
+        "133619"
+      ],
+      "home": "Bournemouth",
+      "away": "Brighton and Hove Albion",
+      "title": "Bournemouth v Brighton and Hove Albion",
+      "competition": "English Premier League",
+      "startsAt": 1796242500000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2494121",
+      "checkedAt": "2026-11-30",
+      "status": "scheduled",
+      "tv": [
+        {
+          "country": "India",
+          "channel": "Disney+ Hotstar",
+          "providerChannelId": "582"
+        },
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 7 NZ",
+          "providerChannelId": "229"
+        }
+      ],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2494123",
+      "provider": "TheSportsDB",
+      "providerEventId": "2494123",
+      "providerTeamIds": [
+        "133616",
+        "133600"
+      ],
+      "home": "Tottenham Hotspur",
+      "away": "Fulham",
+      "title": "Tottenham Hotspur v Fulham",
+      "competition": "English Premier League",
+      "startsAt": 1796328000000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2494123",
+      "checkedAt": "2026-11-30",
+      "status": "scheduled",
+      "tv": [
+        {
+          "country": "Iceland",
+          "channel": "Stöð 2 Sport IS",
+          "providerChannelId": "7941"
+        },
+        {
+          "country": "United Kingdom",
+          "channel": "Sky Sports Premier League",
+          "providerChannelId": "8647"
         }
       ],
       "tvCoverage": "partial"
