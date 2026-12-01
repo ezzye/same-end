@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-11-30",
-  "fetchedAt": "2026-11-30T15:20:05.379Z",
-  "dataHash": "450ddf2e3a4ab2fba6e62d4b79136ef805694a38c76cf7c62ad71a86944cefef",
+  "checkedAt": "2026-12-01",
+  "fetchedAt": "2026-12-01T22:33:46.063Z",
+  "dataHash": "e76b732e4196e223734f2d34a9b49e438424f09c4fde27b7a833bc2c270f88f2",
   "timezone": "UTC",
   "provider": "TheSportsDB",
   "providerApi": "v1",
@@ -87,36 +87,6 @@
       "status": "scheduled"
     },
     {
-      "id": "thesportsdb-2494129",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494129",
-      "providerTeamIds": [
-        "133625",
-        "133622"
-      ],
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "title": "Coventry City v Ipswich Town",
-      "competition": "English Premier League",
-      "startsAt": 1796155200000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494129",
-      "checkedAt": "2026-11-30",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "Iceland",
-          "channel": "Stöð 2 Sport IS",
-          "providerChannelId": "7941"
-        },
-        {
-          "country": "United Kingdom",
-          "channel": "Sky Sports Premier League",
-          "providerChannelId": "8647"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
       "id": "thesportsdb-2494127",
       "provider": "TheSportsDB",
       "providerEventId": "2494127",
@@ -130,7 +100,7 @@
       "competition": "English Premier League",
       "startsAt": 1796239800000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494127",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "status": "scheduled",
       "tv": [
         {
@@ -160,7 +130,7 @@
       "competition": "English Premier League",
       "startsAt": 1796239800000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494124",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "status": "scheduled",
       "tv": [
         {
@@ -190,7 +160,7 @@
       "competition": "English Premier League",
       "startsAt": 1796239800000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494122",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "status": "scheduled",
       "tv": [
         {
@@ -220,7 +190,7 @@
       "competition": "English Premier League",
       "startsAt": 1796239800000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494125",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "status": "scheduled",
       "tv": [
         {
@@ -250,7 +220,7 @@
       "competition": "English Premier League",
       "startsAt": 1796242500000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494126",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "status": "scheduled",
       "tv": [
         {
@@ -280,7 +250,7 @@
       "competition": "English Premier League",
       "startsAt": 1796242500000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494120",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "status": "scheduled",
       "tv": [
         {
@@ -310,7 +280,7 @@
       "competition": "English Premier League",
       "startsAt": 1796242500000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494128",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "status": "scheduled",
       "tv": [
         {
@@ -340,7 +310,7 @@
       "competition": "English Premier League",
       "startsAt": 1796242500000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494121",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "status": "scheduled",
       "tv": [
         {
@@ -370,7 +340,7 @@
       "competition": "English Premier League",
       "startsAt": 1796328000000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494123",
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-01",
       "status": "scheduled",
       "tv": [
         {
