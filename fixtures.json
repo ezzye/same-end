@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-07",
-  "fetchedAt": "2026-12-07T15:10:08.966Z",
-  "dataHash": "3bff4304448dcfd19e966c63ffa26b782f4dcb3a42dd9a0154084280960c66b9",
+  "checkedAt": "2026-12-08",
+  "fetchedAt": "2026-12-08T15:27:30.815Z",
+  "dataHash": "f212f3bd6cd0caacef97d6db6bcf40617f8588949566c78a97ec651279e0e63e",
   "timezone": "UTC",
   "provider": "TheSportsDB",
   "providerApi": "v1",
@@ -100,7 +100,7 @@
       "competition": "UEFA Champions League",
       "startsAt": 1796760000000,
       "sourceUrl": "https://www.thesportsdb.com/event/2594536",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
@@ -130,7 +130,7 @@
       "competition": "UEFA Champions League",
       "startsAt": 1796760000000,
       "sourceUrl": "https://www.thesportsdb.com/event/2594615",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
@@ -160,13 +160,18 @@
       "competition": "UEFA Champions League",
       "startsAt": 1796760000000,
       "sourceUrl": "https://www.thesportsdb.com/event/2594551",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
           "country": "United States",
           "channel": "Paramount+ US",
           "providerChannelId": "6001"
+        },
+        {
+          "country": "Spain",
+          "channel": "M+ Liga de Campeones 3",
+          "providerChannelId": "8674"
         }
       ],
       "tvCoverage": "partial"
@@ -185,7 +190,7 @@
       "competition": "UEFA Champions League",
       "startsAt": 1796846400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2594545",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
@@ -215,7 +220,7 @@
       "competition": "UEFA Champions League",
       "startsAt": 1796846400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2594540",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
@@ -240,7 +245,7 @@
       "competition": "UEFA Europa League",
       "startsAt": 1796924700000,
       "sourceUrl": "https://www.thesportsdb.com/event/2594856",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
@@ -270,7 +275,7 @@
       "competition": "UEFA Europa League",
       "startsAt": 1796932800000,
       "sourceUrl": "https://www.thesportsdb.com/event/2594870",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
@@ -300,7 +305,7 @@
       "competition": "UEFA Europa League",
       "startsAt": 1796932800000,
       "sourceUrl": "https://www.thesportsdb.com/event/2594814",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
@@ -325,7 +330,7 @@
       "competition": "UEFA Conference League",
       "startsAt": 1796932800000,
       "sourceUrl": "https://www.thesportsdb.com/event/2594704",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
@@ -350,13 +355,18 @@
       "competition": "English Premier League",
       "startsAt": 1797087600000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494146",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
           "country": "Iceland",
           "channel": "Stöð 2 Sport 3 IS",
           "providerChannelId": "7943"
+        },
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 3 NZ",
+          "providerChannelId": "226"
         }
       ],
       "tvCoverage": "partial"
@@ -375,13 +385,18 @@
       "competition": "English Premier League",
       "startsAt": 1797087600000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494141",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
           "country": "Iceland",
           "channel": "Stöð 2 Sport 2 IS",
           "providerChannelId": "7942"
+        },
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 2 NZ",
+          "providerChannelId": "225"
         }
       ],
       "tvCoverage": "partial"
@@ -400,13 +415,18 @@
       "competition": "English Premier League",
       "startsAt": 1797087600000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494140",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
           "country": "Iceland",
           "channel": "Stöð 2 Sport 4 IS",
           "providerChannelId": "7944"
+        },
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 4 NZ",
+          "providerChannelId": "227"
         }
       ],
       "tvCoverage": "partial"
@@ -425,13 +445,18 @@
       "competition": "English Premier League",
       "startsAt": 1797096600000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494143",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
           "country": "Iceland",
           "channel": "Stöð 2 Sport IS",
           "providerChannelId": "7941"
+        },
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 8 NZ",
+          "providerChannelId": "230"
         }
       ],
       "tvCoverage": "partial"
@@ -450,13 +475,18 @@
       "competition": "English Premier League",
       "startsAt": 1797170400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494144",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
           "country": "Iceland",
           "channel": "Stöð 2 Sport 2 IS",
           "providerChannelId": "7942"
+        },
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 7 NZ",
+          "providerChannelId": "229"
         }
       ],
       "tvCoverage": "partial"
@@ -475,13 +505,18 @@
       "competition": "English Premier League",
       "startsAt": 1797170400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494148",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
           "country": "Iceland",
           "channel": "Stöð 2 Sport 3 IS",
           "providerChannelId": "7943"
+        },
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 4 NZ",
+          "providerChannelId": "227"
         }
       ],
       "tvCoverage": "partial"
@@ -500,13 +535,18 @@
       "competition": "English Premier League",
       "startsAt": 1797179400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494149",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [
         {
           "country": "Iceland",
           "channel": "Stöð 2 Sport IS",
           "providerChannelId": "7941"
+        },
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 8 NZ",
+          "providerChannelId": "230"
         }
       ],
       "tvCoverage": "partial"
@@ -525,7 +565,7 @@
       "competition": "English Premier League",
       "startsAt": 1797278400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494147",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "status": "scheduled",
       "tv": [],
       "tvCoverage": "partial"
