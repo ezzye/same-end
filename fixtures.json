@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-09",
-  "fetchedAt": "2026-12-09T17:53:04.195Z",
-  "dataHash": "efce149af1046e37f1e70386b2e99cf21c3c74d0cc40f95b81e84054dd978eb6",
+  "checkedAt": "2026-12-10",
+  "fetchedAt": "2026-12-10T19:36:49.631Z",
+  "dataHash": "c8101b38d51bf20984168da648afd11d5f2a032c1987c9369680ce2a0bdb5ac9",
   "timezone": "UTC",
   "provider": "TheSportsDB",
   "providerApi": "v1",
@@ -87,96 +87,6 @@
       "status": "scheduled"
     },
     {
-      "id": "thesportsdb-2594545",
-      "provider": "TheSportsDB",
-      "providerEventId": "2594545",
-      "providerTeamIds": [
-        "133604",
-        "133738"
-      ],
-      "home": "Arsenal",
-      "away": "Real Madrid",
-      "title": "Arsenal v Real Madrid",
-      "competition": "UEFA Champions League",
-      "startsAt": 1796846400000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2594545",
-      "checkedAt": "2026-12-09",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "United States",
-          "channel": "Paramount+ US",
-          "providerChannelId": "6001"
-        },
-        {
-          "country": "Brazil",
-          "channel": "HBO Max BR",
-          "providerChannelId": "3600"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2594540",
-      "provider": "TheSportsDB",
-      "providerEventId": "2594540",
-      "providerTeamIds": [
-        "133602",
-        "134114"
-      ],
-      "home": "Liverpool",
-      "away": "Porto",
-      "title": "Liverpool v Porto",
-      "competition": "UEFA Champions League",
-      "startsAt": 1796846400000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2594540",
-      "checkedAt": "2026-12-09",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "United States",
-          "channel": "Paramount+ US",
-          "providerChannelId": "6001"
-        },
-        {
-          "country": "Spain",
-          "channel": "M+ Liga de Campeones 5",
-          "providerChannelId": "8676"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2594856",
-      "provider": "TheSportsDB",
-      "providerEventId": "2594856",
-      "providerTeamIds": [
-        "135297",
-        "133632"
-      ],
-      "home": "Jagiellonia Białystok",
-      "away": "Crystal Palace",
-      "title": "Jagiellonia Białystok v Crystal Palace",
-      "competition": "UEFA Europa League",
-      "startsAt": 1796924700000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2594856",
-      "checkedAt": "2026-12-09",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "United States",
-          "channel": "Paramount+ US",
-          "providerChannelId": "6001"
-        },
-        {
-          "country": "Iceland",
-          "channel": "Stöð 2 Sport IS",
-          "providerChannelId": "7941"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
       "id": "thesportsdb-2594870",
       "provider": "TheSportsDB",
       "providerEventId": "2594870",
@@ -190,7 +100,7 @@
       "competition": "UEFA Europa League",
       "startsAt": 1796932800000,
       "sourceUrl": "https://www.thesportsdb.com/event/2594870",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "status": "scheduled",
       "tv": [
         {
@@ -220,7 +130,7 @@
       "competition": "UEFA Europa League",
       "startsAt": 1796932800000,
       "sourceUrl": "https://www.thesportsdb.com/event/2594814",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "status": "scheduled",
       "tv": [
         {
@@ -245,7 +155,7 @@
       "competition": "UEFA Conference League",
       "startsAt": 1796932800000,
       "sourceUrl": "https://www.thesportsdb.com/event/2594704",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "status": "scheduled",
       "tv": [
         {
@@ -270,7 +180,7 @@
       "competition": "English Premier League",
       "startsAt": 1797087600000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494146",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "status": "scheduled",
       "tv": [
         {
@@ -300,7 +210,7 @@
       "competition": "English Premier League",
       "startsAt": 1797087600000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494141",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "status": "scheduled",
       "tv": [
         {
@@ -330,7 +240,7 @@
       "competition": "English Premier League",
       "startsAt": 1797087600000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494140",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "status": "scheduled",
       "tv": [
         {
@@ -360,7 +270,7 @@
       "competition": "English Premier League",
       "startsAt": 1797096600000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494143",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "status": "scheduled",
       "tv": [
         {
@@ -372,6 +282,36 @@
           "country": "New Zealand",
           "channel": "Sky Sport 8 NZ",
           "providerChannelId": "230"
+        }
+      ],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2494142",
+      "provider": "TheSportsDB",
+      "providerEventId": "2494142",
+      "providerTeamIds": [
+        "133604",
+        "134301"
+      ],
+      "home": "Arsenal",
+      "away": "Bournemouth",
+      "title": "Arsenal v Bournemouth",
+      "competition": "English Premier League",
+      "startsAt": 1797170400000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2494142",
+      "checkedAt": "2026-12-10",
+      "status": "scheduled",
+      "tv": [
+        {
+          "country": "Iceland",
+          "channel": "Stöð 2 Sport IS",
+          "providerChannelId": "7941"
+        },
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 3 NZ",
+          "providerChannelId": "226"
         }
       ],
       "tvCoverage": "partial"
@@ -390,7 +330,7 @@
       "competition": "English Premier League",
       "startsAt": 1797170400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494144",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "status": "scheduled",
       "tv": [
         {
@@ -420,7 +360,7 @@
       "competition": "English Premier League",
       "startsAt": 1797170400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494148",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "status": "scheduled",
       "tv": [
         {
@@ -450,7 +390,7 @@
       "competition": "English Premier League",
       "startsAt": 1797179400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494149",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "status": "scheduled",
       "tv": [
         {
@@ -480,7 +420,7 @@
       "competition": "English Premier League",
       "startsAt": 1797188400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494145",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "status": "scheduled",
       "tv": [
         {
@@ -505,7 +445,7 @@
       "competition": "English Premier League",
       "startsAt": 1797278400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494147",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "status": "scheduled",
       "tv": [
         {
