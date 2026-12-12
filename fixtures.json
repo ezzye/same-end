@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-11",
-  "fetchedAt": "2026-12-11T20:48:20.416Z",
-  "dataHash": "f85c5229c8cb0ed064d9c1ff82a9936e904d584ad900727b73a2919458754c55",
+  "checkedAt": "2026-12-12",
+  "fetchedAt": "2026-12-12T19:35:13.764Z",
+  "dataHash": "0e96b7ffba62ae72ad118fb47e2a01784b9981cc9d5fe56c782e92f2e1cf97fd",
   "timezone": "UTC",
   "provider": "TheSportsDB",
   "providerApi": "v1",
@@ -87,126 +87,6 @@
       "status": "scheduled"
     },
     {
-      "id": "thesportsdb-2494146",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494146",
-      "providerTeamIds": [
-        "133622",
-        "134777"
-      ],
-      "home": "Ipswich Town",
-      "away": "Newcastle United",
-      "title": "Ipswich Town v Newcastle United",
-      "competition": "English Premier League",
-      "startsAt": 1797087600000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494146",
-      "checkedAt": "2026-12-11",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "Iceland",
-          "channel": "Stöð 2 Sport 3 IS",
-          "providerChannelId": "7943"
-        },
-        {
-          "country": "New Zealand",
-          "channel": "Sky Sport 3 NZ",
-          "providerChannelId": "226"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2494141",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494141",
-      "providerTeamIds": [
-        "133602",
-        "133635"
-      ],
-      "home": "Liverpool",
-      "away": "Leeds United",
-      "title": "Liverpool v Leeds United",
-      "competition": "English Premier League",
-      "startsAt": 1797087600000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494141",
-      "checkedAt": "2026-12-11",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "Iceland",
-          "channel": "Stöð 2 Sport 2 IS",
-          "providerChannelId": "7942"
-        },
-        {
-          "country": "New Zealand",
-          "channel": "Sky Sport 2 NZ",
-          "providerChannelId": "225"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2494140",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494140",
-      "providerTeamIds": [
-        "133600",
-        "134355"
-      ],
-      "home": "Fulham",
-      "away": "Brentford",
-      "title": "Fulham v Brentford",
-      "competition": "English Premier League",
-      "startsAt": 1797087600000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494140",
-      "checkedAt": "2026-12-11",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "Iceland",
-          "channel": "Stöð 2 Sport 4 IS",
-          "providerChannelId": "7944"
-        },
-        {
-          "country": "New Zealand",
-          "channel": "Sky Sport 4 NZ",
-          "providerChannelId": "227"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2494143",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494143",
-      "providerTeamIds": [
-        "133613",
-        "133610"
-      ],
-      "home": "Manchester City",
-      "away": "Chelsea",
-      "title": "Manchester City v Chelsea",
-      "competition": "English Premier League",
-      "startsAt": 1797096600000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494143",
-      "checkedAt": "2026-12-11",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "Iceland",
-          "channel": "Stöð 2 Sport IS",
-          "providerChannelId": "7941"
-        },
-        {
-          "country": "New Zealand",
-          "channel": "Sky Sport 8 NZ",
-          "providerChannelId": "230"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
       "id": "thesportsdb-2494142",
       "provider": "TheSportsDB",
       "providerEventId": "2494142",
@@ -220,7 +100,7 @@
       "competition": "English Premier League",
       "startsAt": 1797170400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494142",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "status": "scheduled",
       "tv": [
         {
@@ -250,7 +130,7 @@
       "competition": "English Premier League",
       "startsAt": 1797170400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494144",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "status": "scheduled",
       "tv": [
         {
@@ -280,7 +160,7 @@
       "competition": "English Premier League",
       "startsAt": 1797170400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494148",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "status": "scheduled",
       "tv": [
         {
@@ -310,7 +190,7 @@
       "competition": "English Premier League",
       "startsAt": 1797179400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494149",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "status": "scheduled",
       "tv": [
         {
@@ -340,13 +220,18 @@
       "competition": "English Premier League",
       "startsAt": 1797188400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494145",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "status": "scheduled",
       "tv": [
         {
           "country": "New Zealand",
           "channel": "Sky Sport 8 NZ",
           "providerChannelId": "230"
+        },
+        {
+          "country": "United Kingdom",
+          "channel": "TNT Sports 1",
+          "providerChannelId": "6518"
         }
       ],
       "tvCoverage": "partial"
@@ -365,13 +250,18 @@
       "competition": "English Premier League",
       "startsAt": 1797278400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494147",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2026-12-12",
       "status": "scheduled",
       "tv": [
         {
           "country": "New Zealand",
           "channel": "Sky Sport 8 NZ",
           "providerChannelId": "230"
+        },
+        {
+          "country": "United Kingdom",
+          "channel": "Sky Sports Main Event",
+          "providerChannelId": "8646"
         }
       ],
       "tvCoverage": "partial"
