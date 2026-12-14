@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-13",
-  "fetchedAt": "2026-12-13T19:00:29.474Z",
-  "dataHash": "f539f4affcef6605e14c015a56281b257cda06ff30f20c90cda653ad0877a337",
+  "checkedAt": "2026-12-14",
+  "fetchedAt": "2026-12-14T20:46:01.167Z",
+  "dataHash": "5f98789904645bff81df79eb6e9121ceb1806212869a856fce4000e80bb2890f",
   "timezone": "UTC",
   "provider": "TheSportsDB",
   "providerApi": "v1",
@@ -87,36 +87,6 @@
       "status": "scheduled"
     },
     {
-      "id": "thesportsdb-2494147",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494147",
-      "providerTeamIds": [
-        "133617",
-        "133616"
-      ],
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "title": "Hull City v Tottenham Hotspur",
-      "competition": "English Premier League",
-      "startsAt": 1797278400000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494147",
-      "checkedAt": "2026-12-13",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "New Zealand",
-          "channel": "Sky Sport 8 NZ",
-          "providerChannelId": "230"
-        },
-        {
-          "country": "United Kingdom",
-          "channel": "Sky Sports Main Event",
-          "providerChannelId": "8646"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
       "id": "thesportsdb-2625268",
       "provider": "TheSportsDB",
       "providerEventId": "2625268",
@@ -130,7 +100,7 @@
       "competition": "EFL Cup",
       "startsAt": 1797364800000,
       "sourceUrl": "https://www.thesportsdb.com/event/2625268",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "status": "scheduled",
       "tv": [
         {
@@ -147,6 +117,25 @@
       "tvCoverage": "partial"
     },
     {
+      "id": "thesportsdb-2625269",
+      "provider": "TheSportsDB",
+      "providerEventId": "2625269",
+      "providerTeamIds": [
+        "133632",
+        "133603"
+      ],
+      "home": "Crystal Palace",
+      "away": "Sunderland",
+      "title": "Crystal Palace v Sunderland",
+      "competition": "EFL Cup",
+      "startsAt": 1797449400000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2625269",
+      "checkedAt": "2026-12-14",
+      "status": "scheduled",
+      "tv": [],
+      "tvCoverage": "partial"
+    },
+    {
       "id": "thesportsdb-2625267",
       "provider": "TheSportsDB",
       "providerEventId": "2625267",
@@ -160,9 +149,64 @@
       "competition": "EFL Cup",
       "startsAt": 1797451200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2625267",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "status": "scheduled",
       "tv": [],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2625490",
+      "provider": "TheSportsDB",
+      "providerEventId": "2625490",
+      "providerTeamIds": [
+        "134374",
+        "133615"
+      ],
+      "home": "Fleetwood Town",
+      "away": "Everton",
+      "title": "Fleetwood Town v Everton",
+      "competition": "EFL Cup",
+      "startsAt": 1797537600000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2625490",
+      "checkedAt": "2026-12-14",
+      "status": "scheduled",
+      "tv": [
+        {
+          "country": "United Kingdom",
+          "channel": "ITV1",
+          "providerChannelId": "7170"
+        },
+        {
+          "country": "United Kingdom",
+          "channel": "Sky Sports Main Event",
+          "providerChannelId": "8646"
+        }
+      ],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2594755",
+      "provider": "TheSportsDB",
+      "providerEventId": "2594755",
+      "providerTeamIds": [
+        "133746",
+        "133619"
+      ],
+      "home": "Panathinaikos",
+      "away": "Brighton and Hove Albion",
+      "title": "Panathinaikos v Brighton and Hove Albion",
+      "competition": "UEFA Conference League",
+      "startsAt": 1797537600000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2594755",
+      "checkedAt": "2026-12-14",
+      "status": "scheduled",
+      "tv": [
+        {
+          "country": "United States",
+          "channel": "Paramount+ US",
+          "providerChannelId": "6001"
+        }
+      ],
       "tvCoverage": "partial"
     },
     {
@@ -179,9 +223,40 @@
       "competition": "English Premier League",
       "startsAt": 1797683400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494156",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "status": "scheduled",
-      "tv": [],
+      "tv": [
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 8 NZ",
+          "providerChannelId": "230"
+        }
+      ],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2494150",
+      "provider": "TheSportsDB",
+      "providerEventId": "2494150",
+      "providerTeamIds": [
+        "134301",
+        "133625"
+      ],
+      "home": "Bournemouth",
+      "away": "Coventry City",
+      "title": "Bournemouth v Coventry City",
+      "competition": "English Premier League",
+      "startsAt": 1797692400000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2494150",
+      "checkedAt": "2026-12-14",
+      "status": "scheduled",
+      "tv": [
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 7 NZ",
+          "providerChannelId": "229"
+        }
+      ],
       "tvCoverage": "partial"
     },
     {
@@ -198,9 +273,15 @@
       "competition": "English Premier League",
       "startsAt": 1797692400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494157",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "status": "scheduled",
-      "tv": [],
+      "tv": [
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 6 NZ",
+          "providerChannelId": "228"
+        }
+      ],
       "tvCoverage": "partial"
     },
     {
@@ -217,7 +298,45 @@
       "competition": "English Premier League",
       "startsAt": 1797775200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494155",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
+      "status": "scheduled",
+      "tv": [],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2494158",
+      "provider": "TheSportsDB",
+      "providerEventId": "2494158",
+      "providerTeamIds": [
+        "133720",
+        "133615"
+      ],
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "title": "Nottingham Forest v Everton",
+      "competition": "English Premier League",
+      "startsAt": 1797775200000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2494158",
+      "checkedAt": "2026-12-14",
+      "status": "scheduled",
+      "tv": [],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2494152",
+      "provider": "TheSportsDB",
+      "providerEventId": "2494152",
+      "providerTeamIds": [
+        "133604",
+        "133612"
+      ],
+      "home": "Arsenal",
+      "away": "Manchester United",
+      "title": "Arsenal v Manchester United",
+      "competition": "English Premier League",
+      "startsAt": 1797784200000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2494152",
+      "checkedAt": "2026-12-14",
       "status": "scheduled",
       "tv": [],
       "tvCoverage": "partial"
@@ -236,7 +355,7 @@
       "competition": "English Premier League",
       "startsAt": 1797883200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494153",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "status": "scheduled",
       "tv": [],
       "tvCoverage": "partial"
