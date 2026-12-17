@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-16",
-  "fetchedAt": "2026-12-16T15:20:56.997Z",
-  "dataHash": "d8eadb2c8ed6b246cf61aa895ed35862c89ab770d8abc76b8983ea53cb6fd318",
+  "checkedAt": "2026-12-17",
+  "fetchedAt": "2026-12-17T10:56:01.611Z",
+  "dataHash": "76694cf87e3716f42f0d476123444302fcb8fdc23bbda54e1b18afb56d1a3765",
   "timezone": "UTC",
   "provider": "TheSportsDB",
   "providerApi": "v1",
@@ -87,66 +87,6 @@
       "status": "scheduled"
     },
     {
-      "id": "thesportsdb-2625269",
-      "provider": "TheSportsDB",
-      "providerEventId": "2625269",
-      "providerTeamIds": [
-        "133632",
-        "133603"
-      ],
-      "home": "Crystal Palace",
-      "away": "Sunderland",
-      "title": "Crystal Palace v Sunderland",
-      "competition": "EFL Cup",
-      "startsAt": 1797449400000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2625269",
-      "checkedAt": "2026-12-16",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "United Kingdom",
-          "channel": "Sky Sports+",
-          "providerChannelId": "8005"
-        },
-        {
-          "country": "New Zealand",
-          "channel": "BeIN Sports Connect NZ",
-          "providerChannelId": "7075"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2625267",
-      "provider": "TheSportsDB",
-      "providerEventId": "2625267",
-      "providerTeamIds": [
-        "133602",
-        "134301"
-      ],
-      "home": "Liverpool",
-      "away": "Bournemouth",
-      "title": "Liverpool v Bournemouth",
-      "competition": "EFL Cup",
-      "startsAt": 1797451200000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2625267",
-      "checkedAt": "2026-12-16",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "United Kingdom",
-          "channel": "ITV1",
-          "providerChannelId": "7170"
-        },
-        {
-          "country": "New Zealand",
-          "channel": "BeIN Sports Connect NZ",
-          "providerChannelId": "7075"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
       "id": "thesportsdb-2625490",
       "provider": "TheSportsDB",
       "providerEventId": "2625490",
@@ -160,7 +100,7 @@
       "competition": "EFL Cup",
       "startsAt": 1797537600000,
       "sourceUrl": "https://www.thesportsdb.com/event/2625490",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "status": "scheduled",
       "tv": [
         {
@@ -190,7 +130,7 @@
       "competition": "UEFA Conference League",
       "startsAt": 1797537600000,
       "sourceUrl": "https://www.thesportsdb.com/event/2594755",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "status": "scheduled",
       "tv": [
         {
@@ -215,7 +155,7 @@
       "competition": "English Premier League",
       "startsAt": 1797683400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494156",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "status": "scheduled",
       "tv": [
         {
@@ -245,7 +185,7 @@
       "competition": "English Premier League",
       "startsAt": 1797692400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494150",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "status": "scheduled",
       "tv": [
         {
@@ -270,7 +210,7 @@
       "competition": "English Premier League",
       "startsAt": 1797692400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494154",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "status": "scheduled",
       "tv": [
         {
@@ -295,7 +235,7 @@
       "competition": "English Premier League",
       "startsAt": 1797692400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494157",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "status": "scheduled",
       "tv": [
         {
@@ -320,7 +260,7 @@
       "competition": "English Premier League",
       "startsAt": 1797701400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494151",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "status": "scheduled",
       "tv": [
         {
@@ -332,6 +272,31 @@
           "country": "United Kingdom",
           "channel": "Sky Sports Premier League",
           "providerChannelId": "8647"
+        }
+      ],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2494159",
+      "provider": "TheSportsDB",
+      "providerEventId": "2494159",
+      "providerTeamIds": [
+        "133603",
+        "133632"
+      ],
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "title": "Sunderland v Crystal Palace",
+      "competition": "English Premier League",
+      "startsAt": 1797775200000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2494159",
+      "checkedAt": "2026-12-17",
+      "status": "scheduled",
+      "tv": [
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 8 NZ",
+          "providerChannelId": "230"
         }
       ],
       "tvCoverage": "partial"
@@ -350,7 +315,7 @@
       "competition": "English Premier League",
       "startsAt": 1797775200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494155",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "status": "scheduled",
       "tv": [
         {
@@ -375,7 +340,7 @@
       "competition": "English Premier League",
       "startsAt": 1797775200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494158",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "status": "scheduled",
       "tv": [
         {
@@ -400,7 +365,7 @@
       "competition": "English Premier League",
       "startsAt": 1797784200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494152",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "status": "scheduled",
       "tv": [
         {
@@ -430,7 +395,7 @@
       "competition": "English Premier League",
       "startsAt": 1797883200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494153",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-17",
       "status": "scheduled",
       "tv": [
         {
