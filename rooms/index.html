@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="index, follow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src https://n2dyzit6e56ajocyqghad2qsbq0jfooh.lambda-url.eu-west-1.on.aws; base-uri 'none'; form-action 'none'"><meta name="same-end-control-origin" content="https://n2dyzit6e56ajocyqghad2qsbq0jfooh.lambda-url.eu-west-1.on.aws">
+<title>Listed rooms · Same End</title>
+<link rel="icon" href="/favicon.ico">
+<style>
+@font-face{font-family:Atkinson;font-display:swap;src:url('/fonts/atkinson-hyperlegible-latin-400-normal.woff2')}
+@font-face{font-family:Atkinson;font-weight:700;font-display:swap;src:url('/fonts/atkinson-hyperlegible-latin-700-normal.woff2')}
+@font-face{font-family:Barlow;font-weight:800;font-display:swap;src:url('/fonts/barlow-condensed-latin-800-normal.woff2')}
+:root{--paper:#f7f5f0;--surface:#fffdf8;--ink:#211e22;--muted:#615b62;--line:#d4cfc7;--red:#a43725;--coral:#f27658;--wash:#ffe6d9;--green:#236246;background:var(--paper);color:var(--ink);font:17px/1.4 Atkinson,system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root{--paper:#151419;--surface:#242127;--ink:#fcf9f3;--line:#4b464e;--muted:#c6bfc6;--red:#ff937b;--wash:#453338;--green:#8fe4b6}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{max-width:1140px;margin:0 auto;padding:0 clamp(16px,4vw,48px) 64px}
+a,button{color:inherit;cursor:pointer}
+a{text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--red)}
+button{display:flex;align-items:center;justify-content:center;border-radius:50%;border:1px solid var(--line);background:var(--surface);width:46px;height:46px;font:inherit;flex:none}
+button:hover{color:var(--red);border-color:currentColor}
+button:disabled{cursor:wait;opacity:.55}
+a:focus-visible,button:focus-visible,#box:focus-within{outline:3px solid var(--red);outline-offset:3px}
+header,header a,#filter,#box,.top,.open,#back{display:flex;align-items:center;gap:10px}
+header,.top{justify-content:space-between}
+header{min-height:68px;border-bottom:1px solid var(--line);font-weight:bold}
+header a,#back{min-height:46px;text-decoration:none}
+header a:first-child{font:800 30px/.9 Barlow,sans-serif;letter-spacing:-.045em;gap:6px}
+header b,#back{color:var(--red)}
+header svg{color:var(--coral)}
+#back{width:fit-content;margin-top:16px;font-weight:bold}
+h1,h2{font:800 clamp(44px,7vw,78px)/1 Barlow,sans-serif;letter-spacing:-.025em;margin:clamp(30px,5vw,60px) 0 24px;overflow-wrap:anywhere}
+#back:not([hidden])+h1{margin-top:15px;max-width:880px}
+#filter{max-width:760px}
+#box{background:var(--surface);height:58px;border:1.5px solid var(--muted);border-radius:15px;padding:0 7px 0 15px;flex:1;min-width:0;gap:5px}
+#box svg{flex:none;color:var(--red)}
+input{background:none;color:inherit;min-width:0;flex:1;border:0;outline:0;font:inherit;padding:12px 4px;appearance:none}
+input::placeholder{color:var(--muted);opacity:1}
+input::-webkit-search-cancel-button{display:none}
+#clear{font:400 25px/1 system-ui;background:none;border:none}
+#status{margin:16px 0;color:var(--muted)}
+#status:empty{margin:0}
+#results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(292px,100%),1fr));gap:16px}
+article{display:flex;flex-direction:column;min-width:0;max-width:640px;border:1px solid var(--line);background:var(--surface);padding:22px;border-radius:20px;overflow-wrap:anywhere;gap:9px}
+.top{margin-bottom:10px}
+.tile{font:800 29px/1 Barlow,sans-serif;width:54px;height:54px;border-radius:17px;display:grid;place-items:center;background:var(--wash);color:var(--red);transform:rotate(-5deg)}
+.presence{font-weight:bold;font-size:16px;display:flex;align-items:center;gap:7px;color:var(--muted)}
+.presence:before{content:"";width:8px;height:8px;background:currentColor;border-radius:50%}
+[data-state=live] .presence{color:var(--green)}
+[data-state=earlier] .presence{color:var(--red)}
+h2{font-size:33px;margin:0}
+h2 a{text-decoration:none}
+h2 a:is(:focus-visible,:hover){text-decoration:underline}
+p{margin:0}
+.host{color:var(--muted)}
+article p:last-of-type{padding-bottom:15px}
+.open{justify-content:space-between;background:var(--coral);color:#211516;font-weight:bold;min-height:48px;padding:10px 17px;border-radius:12px;text-decoration:none;margin-top:auto}
+.open:hover{background:#ff9578;color:#211516}
+.open:after{content:'→';font-size:22px;line-height:1}
+#try{margin:20px 0 4px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:6px;padding:25px;min-height:195px;width:min(100%,470px);border-radius:18px;background:linear-gradient(8deg,#100d16ee,#180f1a40),url('/photos/floodlit-stadium-960.webp') 50% 54%/cover;color:#fffdf8;text-decoration:none}
+#try strong{font:800 44px/1 Barlow,sans-serif}
+#try span{display:inline-block;margin-top:5px;background:var(--coral);color:#211516;border-radius:20px;padding:9px 17px;font-weight:bold}
+#try:hover span{background:#ff9578}
+#retry{margin-top:18px;width:auto;border-radius:25px;padding:0 18px;gap:7px;font-weight:bold;color:var(--muted)}
+#retry:hover{color:var(--red)}
+@media(max-width:480px){header{min-height:60px}article{padding:18px}#box{padding-left:12px}#box svg{width:20px}input{font-size:16px}}
+</style>
+<script defer src="/rooms/search-a3c643451521674c.js"></script>
+</head>
+<body>
+<header>
+ <a href="/" aria-label="Same End"><svg viewBox="0 0 40 32" width="36" height="30" aria-hidden="true" fill="none"><g stroke="currentColor" stroke-width="4.5"><rect x="3" y="10" width="20" height="15" rx="5" transform="rotate(-16 13 18)"/><rect x="17" y="6" width="20" height="15" rx="5" transform="rotate(-16 27 14)"/></g></svg><span>same<b>end</b></span></a>
+ <a href="/">Home</a>
+</header>
+<main>
+ <a href="/rooms/" hidden id="back">← All listed rooms</a>
+ <h1 id="heading">Listed rooms</h1>
+ <div role="search" id="filter">
+  <div id="box">
+   <svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+   <input id="search" type="search" aria-label="Search listed rooms" placeholder="Room, host or topic" autocomplete="off" spellcheck="false" autocapitalize="none" maxlength="160" aria-controls="results">
+   <button id="clear" type="button" aria-label="Clear search" hidden>×</button>
+  </div>
+ </div>
+ <p id="status" role="status"></p>
+ <noscript>Turn on JavaScript to see current listings.</noscript>
+ <div id="results"></div>
+ <a href="/" id="try" hidden><strong>Was it in?</strong><span>Sample room on Home →</span></a>
+ <button type="button" id="retry"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2 7M20 4v7h-7"/></svg>Refresh</button>
+</main>
+</body>
+</html>

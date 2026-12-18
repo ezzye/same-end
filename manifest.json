@@ -3,25 +3,45 @@
   "domain": "www.sameend.com",
   "controlOrigin": "https://n2dyzit6e56ajocyqghad2qsbq0jfooh.lambda-url.eu-west-1.on.aws",
   "aiOrigin": "https://dldvwd3ue2of4k7qczwzuegqwe0ekock.lambda-url.eu-west-1.on.aws",
-  "appPath": "/app-251e548685f8b174.js",
-  "sourceCommit": "92730e2b1f7e82e138eddf81c7fc2f477060b91c",
+  "appPath": "/app-8b8cb33a11193977.js",
+  "sourceCommit": "48def666952ef102d7bdfef958c6ca9d36a5fd42",
   "mediaLadderOrigin": "https://same-end-mk2-media-ladder-20261117-privatemedia-nptbg8s9qef6.s3.eu-west-1.amazonaws.com",
   "webSourcePullBase": "https://sameend-test-london.b-cdn.net",
   "assets": [
     {
       "path": "/index.html",
-      "bytes": 199691,
-      "sha256": "216981de4b73c07a3daa0d01c24f1849dc4b9c08c97bcd46acf4ca5fa9a05604"
+      "bytes": 227519,
+      "sha256": "5d41c9a8fef514584eae758cc2a6c8ab0509311da6205417467fd07588c21048"
     },
     {
-      "path": "/app-251e548685f8b174.js",
-      "bytes": 5733842,
-      "sha256": "251e548685f8b174a89b0c18038243e31268ed50d759d0a6b1b2297ae9c8bd29"
+      "path": "/app-8b8cb33a11193977.js",
+      "bytes": 5756540,
+      "sha256": "8b8cb33a111939776cdc5d70f0c6525f8135f931ee24b72bb7694d59a1c76551"
     },
     {
       "path": "/sw.js",
       "bytes": 624,
       "sha256": "981a37284c9ae241452f804f574d6f3fc0ac479f1d48a5dfb35a5eba44d19680"
+    },
+    {
+      "path": "/rooms/index.html",
+      "bytes": 7125,
+      "sha256": "f04e81896d70bfff0d58a769ca556fe5afcc060d7ef07db4d58ff7abf4440a9b"
+    },
+    {
+      "path": "/rooms/search-a3c643451521674c.js",
+      "bytes": 12256,
+      "sha256": "a3c643451521674c0534086163d4ef051fda556e05e15ddcd7c121a09a376259"
+    },
+    {
+      "path": "/robots.txt",
+      "bytes": 45,
+      "sha256": "7a2c11258de2b61225af6f2a82b6341baa79f643b0c99d706301ed57ffde0887"
+    },
+    {
+      "path": "/sitemap.xml",
+      "bytes": 161,
+      "sha256": "6282f36e15365ee396b83a1da994d1dc14e11b136dc1573af28cc6794d879b05"
     },
     {
       "path": "/rendition/small-video-f02d63acd6b46a2f.js",
