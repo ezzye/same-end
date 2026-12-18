@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-17",
-  "fetchedAt": "2026-12-17T10:56:01.611Z",
-  "dataHash": "76694cf87e3716f42f0d476123444302fcb8fdc23bbda54e1b18afb56d1a3765",
+  "checkedAt": "2026-12-18",
+  "fetchedAt": "2026-12-18T10:30:10.481Z",
+  "dataHash": "8974808dc422da31bd151a0937b59c9d09501b9a7183a33018210a4f7288be07",
   "timezone": "UTC",
   "provider": "TheSportsDB",
   "providerApi": "v1",
@@ -87,61 +87,6 @@
       "status": "scheduled"
     },
     {
-      "id": "thesportsdb-2625490",
-      "provider": "TheSportsDB",
-      "providerEventId": "2625490",
-      "providerTeamIds": [
-        "134374",
-        "133615"
-      ],
-      "home": "Fleetwood Town",
-      "away": "Everton",
-      "title": "Fleetwood Town v Everton",
-      "competition": "EFL Cup",
-      "startsAt": 1797537600000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2625490",
-      "checkedAt": "2026-12-17",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "United Kingdom",
-          "channel": "ITV1",
-          "providerChannelId": "7170"
-        },
-        {
-          "country": "United Kingdom",
-          "channel": "Sky Sports Main Event",
-          "providerChannelId": "8646"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2594755",
-      "provider": "TheSportsDB",
-      "providerEventId": "2594755",
-      "providerTeamIds": [
-        "133746",
-        "133619"
-      ],
-      "home": "Panathinaikos",
-      "away": "Brighton and Hove Albion",
-      "title": "Panathinaikos v Brighton and Hove Albion",
-      "competition": "UEFA Conference League",
-      "startsAt": 1797537600000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2594755",
-      "checkedAt": "2026-12-17",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "United States",
-          "channel": "Paramount+ US",
-          "providerChannelId": "6001"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
       "id": "thesportsdb-2494156",
       "provider": "TheSportsDB",
       "providerEventId": "2494156",
@@ -155,7 +100,7 @@
       "competition": "English Premier League",
       "startsAt": 1797683400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494156",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "status": "scheduled",
       "tv": [
         {
@@ -185,13 +130,18 @@
       "competition": "English Premier League",
       "startsAt": 1797692400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494150",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "status": "scheduled",
       "tv": [
         {
           "country": "New Zealand",
           "channel": "Sky Sport 7 NZ",
           "providerChannelId": "229"
+        },
+        {
+          "country": "United States",
+          "channel": "Peacock Premium",
+          "providerChannelId": "7000"
         }
       ],
       "tvCoverage": "partial"
@@ -210,13 +160,18 @@
       "competition": "English Premier League",
       "startsAt": 1797692400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494154",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "status": "scheduled",
       "tv": [
         {
           "country": "New Zealand",
           "channel": "Sky Sport 5 NZ",
           "providerChannelId": "210"
+        },
+        {
+          "country": "United States",
+          "channel": "Peacock Premium",
+          "providerChannelId": "7000"
         }
       ],
       "tvCoverage": "partial"
@@ -235,13 +190,18 @@
       "competition": "English Premier League",
       "startsAt": 1797692400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494157",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "status": "scheduled",
       "tv": [
         {
           "country": "New Zealand",
           "channel": "Sky Sport 6 NZ",
           "providerChannelId": "228"
+        },
+        {
+          "country": "United States",
+          "channel": "USA Network",
+          "providerChannelId": "5938"
         }
       ],
       "tvCoverage": "partial"
@@ -260,7 +220,7 @@
       "competition": "English Premier League",
       "startsAt": 1797701400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494151",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "status": "scheduled",
       "tv": [
         {
@@ -272,56 +232,6 @@
           "country": "United Kingdom",
           "channel": "Sky Sports Premier League",
           "providerChannelId": "8647"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2494159",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494159",
-      "providerTeamIds": [
-        "133603",
-        "133632"
-      ],
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "title": "Sunderland v Crystal Palace",
-      "competition": "English Premier League",
-      "startsAt": 1797775200000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494159",
-      "checkedAt": "2026-12-17",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "New Zealand",
-          "channel": "Sky Sport 8 NZ",
-          "providerChannelId": "230"
-        }
-      ],
-      "tvCoverage": "partial"
-    },
-    {
-      "id": "thesportsdb-2494155",
-      "provider": "TheSportsDB",
-      "providerEventId": "2494155",
-      "providerTeamIds": [
-        "133619",
-        "133622"
-      ],
-      "home": "Brighton and Hove Albion",
-      "away": "Ipswich Town",
-      "title": "Brighton and Hove Albion v Ipswich Town",
-      "competition": "English Premier League",
-      "startsAt": 1797775200000,
-      "sourceUrl": "https://www.thesportsdb.com/event/2494155",
-      "checkedAt": "2026-12-17",
-      "status": "scheduled",
-      "tv": [
-        {
-          "country": "New Zealand",
-          "channel": "Sky Sport Select NZ",
-          "providerChannelId": "232"
         }
       ],
       "tvCoverage": "partial"
@@ -340,13 +250,78 @@
       "competition": "English Premier League",
       "startsAt": 1797775200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494158",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "status": "scheduled",
       "tv": [
         {
           "country": "New Zealand",
           "channel": "Sky Sport 7 NZ",
           "providerChannelId": "229"
+        },
+        {
+          "country": "United States",
+          "channel": "Peacock Premium",
+          "providerChannelId": "7000"
+        }
+      ],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2494159",
+      "provider": "TheSportsDB",
+      "providerEventId": "2494159",
+      "providerTeamIds": [
+        "133603",
+        "133632"
+      ],
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "title": "Sunderland v Crystal Palace",
+      "competition": "English Premier League",
+      "startsAt": 1797775200000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2494159",
+      "checkedAt": "2026-12-18",
+      "status": "scheduled",
+      "tv": [
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport 8 NZ",
+          "providerChannelId": "230"
+        },
+        {
+          "country": "United States",
+          "channel": "Peacock Premium",
+          "providerChannelId": "7000"
+        }
+      ],
+      "tvCoverage": "partial"
+    },
+    {
+      "id": "thesportsdb-2494155",
+      "provider": "TheSportsDB",
+      "providerEventId": "2494155",
+      "providerTeamIds": [
+        "133619",
+        "133622"
+      ],
+      "home": "Brighton and Hove Albion",
+      "away": "Ipswich Town",
+      "title": "Brighton and Hove Albion v Ipswich Town",
+      "competition": "English Premier League",
+      "startsAt": 1797775200000,
+      "sourceUrl": "https://www.thesportsdb.com/event/2494155",
+      "checkedAt": "2026-12-18",
+      "status": "scheduled",
+      "tv": [
+        {
+          "country": "New Zealand",
+          "channel": "Sky Sport Select NZ",
+          "providerChannelId": "232"
+        },
+        {
+          "country": "United States",
+          "channel": "USA Network",
+          "providerChannelId": "5938"
         }
       ],
       "tvCoverage": "partial"
@@ -365,7 +340,7 @@
       "competition": "English Premier League",
       "startsAt": 1797784200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494152",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "status": "scheduled",
       "tv": [
         {
@@ -395,13 +370,18 @@
       "competition": "English Premier League",
       "startsAt": 1797883200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494153",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "status": "scheduled",
       "tv": [
         {
           "country": "New Zealand",
           "channel": "Sky Sport 8 NZ",
           "providerChannelId": "230"
+        },
+        {
+          "country": "United States",
+          "channel": "USA Network",
+          "providerChannelId": "5938"
         }
       ],
       "tvCoverage": "partial"
