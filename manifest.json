@@ -3,20 +3,20 @@
   "domain": "www.sameend.com",
   "controlOrigin": "https://n2dyzit6e56ajocyqghad2qsbq0jfooh.lambda-url.eu-west-1.on.aws",
   "aiOrigin": "https://dldvwd3ue2of4k7qczwzuegqwe0ekock.lambda-url.eu-west-1.on.aws",
-  "appPath": "/app-8b8cb33a11193977.js",
-  "sourceCommit": "48def666952ef102d7bdfef958c6ca9d36a5fd42",
+  "appPath": "/app-c6249180c02b81d2.js",
+  "sourceCommit": "1d5cb96db70944893acbe20fedd9fa0e03187515",
   "mediaLadderOrigin": "https://same-end-mk2-media-ladder-20261117-privatemedia-nptbg8s9qef6.s3.eu-west-1.amazonaws.com",
   "webSourcePullBase": "https://sameend-test-london.b-cdn.net",
   "assets": [
     {
       "path": "/index.html",
-      "bytes": 227519,
-      "sha256": "5d41c9a8fef514584eae758cc2a6c8ab0509311da6205417467fd07588c21048"
+      "bytes": 238867,
+      "sha256": "8e25be549e867d8b0ee4977ebc9578ffa2e5560f6816698faf59359c1dfdd640"
     },
     {
-      "path": "/app-8b8cb33a11193977.js",
-      "bytes": 5756540,
-      "sha256": "8b8cb33a111939776cdc5d70f0c6525f8135f931ee24b72bb7694d59a1c76551"
+      "path": "/app-c6249180c02b81d2.js",
+      "bytes": 5828120,
+      "sha256": "c6249180c02b81d25a83e40c8359f5d82d37f122ebd6aa5dc83a64f6f61cc2c0"
     },
     {
       "path": "/sw.js",
@@ -44,9 +44,9 @@
       "sha256": "6282f36e15365ee396b83a1da994d1dc14e11b136dc1573af28cc6794d879b05"
     },
     {
-      "path": "/rendition/small-video-f02d63acd6b46a2f.js",
-      "bytes": 1073985,
-      "sha256": "f02d63acd6b46a2f0cc79162f5808983b0267f3c720821cbbeaa6060ea17f9e3"
+      "path": "/rendition/small-video-d748f0fb4146143f.js",
+      "bytes": 1075120,
+      "sha256": "d748f0fb4146143f8046a623f4b07baf1f95f548b21eed8ffd5ae56babc1cf94"
     },
     {
       "path": "/fonts/atkinson-hyperlegible-latin-400-normal.woff2",
@@ -147,6 +147,21 @@
       "path": "/favicon-8fd003b469e0e383.ico",
       "bytes": 5250,
       "sha256": "8fd003b469e0e3831132761ba4e4d221eae9a0cf235dfb01d43ecd7509f71fbe"
+    },
+    {
+      "path": "/sample/wattens-v1.jpg",
+      "bytes": 107496,
+      "sha256": "abb6c2344e644476daba5f72ab41a9c63ff1498ed1efba74b6d5562cde46e511"
+    },
+    {
+      "path": "/sample/whistle-v1.mp4",
+      "bytes": 785728,
+      "sha256": "8ea50f21695a5a6ca1920bd8051c969ce944bc46d1b93befc1514cd69ec963e2"
+    },
+    {
+      "path": "/sample/last-kick-v1.mp4",
+      "bytes": 1364609,
+      "sha256": "ac10b3aaa45cdaa39a2b19babe618d7808c283eae3306aea86c49b4e870617ec"
     },
     {
       "path": "/asr/same-end-asr-9331b0cd503a.js",
