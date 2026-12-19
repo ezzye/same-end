@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-18",
-  "fetchedAt": "2026-12-18T10:30:10.481Z",
+  "checkedAt": "2026-12-19",
+  "fetchedAt": "2026-12-19T09:59:36.177Z",
   "dataHash": "8974808dc422da31bd151a0937b59c9d09501b9a7183a33018210a4f7288be07",
   "timezone": "UTC",
   "provider": "TheSportsDB",
@@ -100,7 +100,7 @@
       "competition": "English Premier League",
       "startsAt": 1797683400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494156",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "status": "scheduled",
       "tv": [
         {
@@ -130,7 +130,7 @@
       "competition": "English Premier League",
       "startsAt": 1797692400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494150",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "status": "scheduled",
       "tv": [
         {
@@ -160,7 +160,7 @@
       "competition": "English Premier League",
       "startsAt": 1797692400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494154",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "status": "scheduled",
       "tv": [
         {
@@ -190,7 +190,7 @@
       "competition": "English Premier League",
       "startsAt": 1797692400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494157",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "status": "scheduled",
       "tv": [
         {
@@ -220,7 +220,7 @@
       "competition": "English Premier League",
       "startsAt": 1797701400000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494151",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "status": "scheduled",
       "tv": [
         {
@@ -250,7 +250,7 @@
       "competition": "English Premier League",
       "startsAt": 1797775200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494158",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "status": "scheduled",
       "tv": [
         {
@@ -280,7 +280,7 @@
       "competition": "English Premier League",
       "startsAt": 1797775200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494159",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "status": "scheduled",
       "tv": [
         {
@@ -310,7 +310,7 @@
       "competition": "English Premier League",
       "startsAt": 1797775200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494155",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "status": "scheduled",
       "tv": [
         {
@@ -340,7 +340,7 @@
       "competition": "English Premier League",
       "startsAt": 1797784200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494152",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "status": "scheduled",
       "tv": [
         {
@@ -370,7 +370,7 @@
       "competition": "English Premier League",
       "startsAt": 1797883200000,
       "sourceUrl": "https://www.thesportsdb.com/event/2494153",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "status": "scheduled",
       "tv": [
         {
